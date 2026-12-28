@@ -1,6 +1,7 @@
 # Automated Drawbridge System
 
 **McMaster University | Automation Technology Engineering | Fall 2026**
+<img width="1206" height="657" alt="image" src="https://github.com/user-attachments/assets/d8dc0baf-1790-4363-afc1-e5c15230f176" />
 
 ## Project Overview
 
